@@ -1,0 +1,22 @@
+ID,Name,Age,Salary,Department,Experience,Performance_Score
+1,Alice Johnson,25,50000,IT,2,85
+2,Bob Smith,,60000,HR,5,90
+3,Charlie Brown,30,999999,Finance,8,75
+4,Diana Prince,35,75000,IT,10,95
+5,Eve Adams,28,65000,Marketing,4,88
+1,Alice Johnson,25,50000,IT,2,85
+6,Frank Miller,40,80000,Finance,15,92
+7,Grace Lee,,70000,HR,7,85
+8,Henry Wilson,33,72000,IT,9,91
+9,Ivy Chen,29,68000,Marketing,5,87
+10,Jack Davis,-5,55000,Finance,1,65
+11,Kate Brown,31,73000,IT,8,89
+12,Liam Garcia,27,62000,HR,3,84
+13,Mia Martinez,36,78000,Finance,12,93
+14,Noah Rodriguez,32,71000,Marketing,7,86
+15,Olivia Lopez,,69000,IT,6,88
+16,Paul Hernandez,34,74000,Finance,10,90
+17,Quinn Gonzalez,26,58000,HR,2,82
+18,Ryan Perez,38,82000,IT,14,94
+19,Sophia Sanchez,30,70000,Marketing,6,87
+20,Thomas Ramirez,29,,Finance,5,85
